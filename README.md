@@ -1,7 +1,7 @@
 # Invoice Payment Optimization Agent
 
 ## Team
-- Name(s): Dat Dang Nguyen (update with full team list if needed)
+- Name: Dat Dang Nguyen 
 - Project track: Implementation Track
 
 ## Project Description
@@ -58,4 +58,4 @@ Tables:
 
 ## Notes
 - Stripe integration is mocked in `tools/payment_tools.py` via `stripe_payment_api()`.
-- If no OpenAI key is provided, the decision agent uses a deterministic LangChain-compatible fallback.
+
